@@ -1,5 +1,5 @@
-# dusk bot downloads
+# si cekap downloads
 
-Installers for dusk bot. Get them from https://dusk.bot/download.
+Installers for si cekap. Get them from https://sicekap.com/download.
 
 Each release lists every file's SHA-256 in `SHA256SUMS`.
